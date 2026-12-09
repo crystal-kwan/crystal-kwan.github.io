@@ -173,7 +173,21 @@ export default async function Project({
               </Text>
             </Row>
           </Row>
-          {post.metadata.images.length > 0 && (
+          {post.metadata.embed ? (
+            <iframe
+              src={post.metadata.embed}
+              title={`${post.metadata.title}: interactive credential`}
+              loading="lazy"
+              style={{
+                width: "100%",
+                aspectRatio: "16 / 10",
+                minHeight: 560,
+                border: "1px solid var(--neutral-alpha-medium)",
+                borderRadius: "var(--radius-m)",
+                background: "var(--page-background)",
+              }}
+            />
+          ) : post.metadata.images.length > 0 && (
             <Media
               priority
               aspectRatio="16 / 9"

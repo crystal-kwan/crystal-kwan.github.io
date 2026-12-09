@@ -21,6 +21,8 @@ type Metadata = {
   tag?: string;
   team: Team[];
   link?: string;
+  /** Projects only: a page shown live in place of the banner image (front matter `embed`). */
+  embed?: string;
   /** `draft: true` in front matter: only rendered by `next dev`, never built for production. */
   draft: boolean;
   /** Projects only: slugs of blog posts shown as "Related writing". */
@@ -66,6 +68,7 @@ function readMDXFile(filePath: string) {
     tag: typeof data.tag === "string" && data.tag.trim() ? data.tag.trim() : undefined,
     team: data.team || [],
     link: data.link || "",
+    embed: typeof data.embed === "string" && data.embed.trim() ? data.embed.trim() : undefined,
     draft: data.draft === true,
     related: asTextList(data.related),
   };
