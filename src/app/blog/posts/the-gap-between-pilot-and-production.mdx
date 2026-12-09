@@ -1,0 +1,36 @@
+---
+title: "The gap between an AI pilot and production"
+subtitle: "Notes from the business side of deployment"
+summary: "Most AI pilots don't fail on the model. They stall in the space between the business process and the build. Here's what I've learned working in that space."
+image: "/images/og/home.jpg"
+publishedAt: "2026-12-01"
+tag: "AI deployment"
+---
+
+I've spent my career between business teams and engineering teams, on insurance claims, warehouse systems and fund operations. The pattern is the same every time. The demo works, and then the project stalls.
+
+## 1. Learn the process before you design the agent
+
+The process documents are never the process. I've learned more from an afternoon beside a claim assessor or a warehouse picker than from any requirements pack. Embedding with the team shows you the exceptions, workarounds and tribal knowledge that the system has to handle.
+
+## 2. Prototype early, in the business's own terms
+
+A working prototype changes the conversation from "could AI do this?" to "is this answer right?". I build small versions early, using real data shapes and real exceptions, so business and engineering can argue about something concrete.
+
+## 3. Speak both languages
+
+The engineers need to talk about API orchestration, vector databases, MCP and evaluation sets. The business needs to talk about cost, risk, controls and who signs off. Someone has to translate in both directions and hold the solution together while they do.
+
+## 4. Decide where the AI stops
+
+Human-in-the-loop isn't a slogan. It's a written policy that says what the system may do alone and what always goes to a person. That one page does more for adoption than any accuracy figure.
+
+## 5. Measure what the business values
+
+Recall and precision matter, but a claims director cares about savings and an operations head cares about cut-offs met. Agree on the business metric before go-live, and report on it.
+
+## 6. Plan for go-live night
+
+Cutover, training and SOPs aren't afterthoughts. On a warehouse re-platforming I trained every member of the floor team and wrote the user guide myself, because a system people don't trust doesn't get used.
+
+These are the parts of the work I enjoy most, and they're why I'm moving into AI deployment strategy.

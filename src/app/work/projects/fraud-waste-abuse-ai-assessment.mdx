@@ -1,0 +1,33 @@
+---
+title: "Fraud, waste & abuse AI assessment"
+publishedAt: "2026-11-01"
+summary: "Turning claim assessors' judgement into ground truth, rules and a Gemini model for a health insurer, measured on recall, precision and savings from non-coverable items."
+related:
+  - "ground-truth-before-the-model"
+images:
+  - "/images/projects/fwa/cover-01.jpg"
+---
+
+## The problem
+
+A health insurer wanted to use a large language model to flag fraud, waste and abuse (FWA) in medical claims. The knowledge needed to do that lived in the heads of experienced claim assessors and doctors. Nobody had written down how they decide a claim item is suspicious or not coverable, so there was no ground truth to build or test a model against.
+
+## What I did
+
+**Mobilisation: collect the ground truth first.** I designed and built a UI tool for claim assessors to tag FWA cases and annotate their reasoning as part of their normal review. That gave the team labelled examples, and the reasons behind them, before any model work started.
+
+**Design: decode how experts decide.** I ran deep-dive prompt engineering sessions with assessors and doctors to work through real FWA scenarios. Together we:
+
+- separated decisions that should be **deterministic rules** (for example, items that are never coverable) from the judgement calls a model should help with;
+- ran **effort-to-value prioritisation** to decide which scenarios to tackle first;
+- catalogued the edge cases, including reimbursement and benefit-limit rules.
+
+**Measurement: agree what "good" means.** I worked with the business on how to calculate the model's recall and precision, and how to turn its findings into a savings figure based on non-coverable items (NCI).
+
+## Why it matters
+
+The model is the easy part to demo and the hard part to trust. Getting assessors to build the ground truth, and agreeing on the metrics up front, means the business can judge the model on its own terms. It also keeps simple rules as rules instead of asking an LLM to rediscover them.
+
+## Status
+
+Ongoing. [Add results once you can share them, such as precision and recall on the test set or projected NCI savings.]

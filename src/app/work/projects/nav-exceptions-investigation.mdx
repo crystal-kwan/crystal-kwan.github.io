@@ -1,0 +1,33 @@
+---
+title: "NAV exceptions investigation"
+publishedAt: "2026-11-20"
+summary: "Mapping how fund accountants investigate NAV control exceptions today, turning each procedure into an evidence-based decision flow, and designing where an AI agent can take over the legwork."
+images:
+  - "/images/projects/nav/cover-01.jpg"
+---
+
+## The problem
+
+Before a fund's NAV is released, an automated control system runs dozens of checks: price movements, stale prices, accrued interest, account balances, class-to-class divergence and more. Every check that breaks lands in an analyst's queue.
+
+At a global custodian bank, the fund accounting teams in Asia and EMEA investigate these exceptions by hand, every day, against a cut-off. The know-how sat in a procedure workbook, scattered across teams, systems and email. Many investigations follow the same few steps every day, but it was hard to see where automation would actually help.
+
+## What I did
+
+**Mapped the as-is process.** I built an interactive register of 95 controls, each with its description, validation formula, tolerances and investigation procedure. With operations leads I shortlisted 20 to focus on: a global set, plus the five highest-volume controls in each of EMEA and Asia.
+
+**Turned procedures into decision flows.** For the shortlisted controls I rewrote the workbook procedure as a hypothesis-driven flow. Each flow starts from a real exception message, tests the likely explanations one by one (for example a market holiday, a newly listed security held at its offer price, a manually input fair value, or a corporate action), and attaches the evidence an analyst would use to confirm each one. Every path ends in a clear outcome: justified with a standard comment, resolved upstream, or escalated.
+
+**Designed the to-be agentic workflow.** For selected controls I designed how an AI agent would run the same procedure. It checks holiday calendars and reference lists itself, asks upstream teams for evidence by email, judges the reply against the procedure, and proposes the closing comment for an analyst to approve.
+
+**Mocked up the analyst's workbench.** I designed a target-state portal where an analyst searches the exceptions queue, opens an exception, and reviews the agent's suggested comment together with the queries and arithmetic it cited.
+
+**Made it usable across regions.** The walkthrough is bilingual (English and Simplified Chinese), so teams in different locations can review the same flows.
+
+## Why it matters
+
+You can't automate a process nobody has written down. Making each investigation explicit, with its hypotheses, evidence and outcome, gives the business and engineering teams a shared spec. It also shows which steps an agent can do safely, and where a person must stay in the loop.
+
+## Outcome
+
+[Add what happened next, for example which controls were prioritised for the agent, the volume or hours in scope, or how stakeholders used the walkthrough.]

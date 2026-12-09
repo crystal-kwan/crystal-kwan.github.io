@@ -1,0 +1,31 @@
+---
+title: "Ground truth before the model"
+subtitle: "What claim assessors taught me about evaluating an LLM"
+summary: "On a fraud, waste and abuse project, the most valuable thing we built first wasn't a model. It was a tagging tool for the people who already knew the answers."
+image: "/images/projects/fwa/cover-01.jpg"
+publishedAt: "2026-11-05"
+tag: "Evaluation"
+---
+
+When a health insurer asked us to use an LLM to spot fraud, waste and abuse in claims, the tempting first step was a prompt and a demo. We started somewhere less exciting: a simple UI where claim assessors could tag suspicious items and note why.
+
+## Why start there
+
+Without ground truth, every model result is an opinion. Assessors and doctors make these calls every day, but their reasoning wasn't written down anywhere. The tagging tool captured it as part of their normal review, so we collected labelled examples, and the reasons behind them, before writing a single production prompt.
+
+## Not everything needs a model
+
+Prompt engineering sessions with assessors and doctors were really requirements sessions. As we worked through scenarios, a clear split appeared:
+
+- Some decisions are **deterministic**. Certain items are simply never coverable, so they belong in rules.
+- Some are **judgement calls**, where context matters and a model can genuinely help.
+
+Pulling the rules out early made the model's job smaller and its results easier to explain.
+
+## Agree on "good" before you measure
+
+We agreed with the business how to calculate recall and precision, and how to turn findings into savings from non-coverable items. Doing that before the results came in meant nobody could move the goalposts afterwards, and it gave the business a number it cared about rather than a model metric.
+
+## The lesson
+
+If you want people to trust an AI assessment, let them build the answer key. It's slower for the first few weeks and much faster every week after that.
