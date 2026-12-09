@@ -59,7 +59,7 @@ export function HeroCentered() {
                     aria-hidden
                   />
                 )}
-                {about.title}
+                About me
               </Row>
             </Button>
           </RevealFx>

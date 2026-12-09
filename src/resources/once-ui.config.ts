@@ -48,7 +48,7 @@ const protectedRoutes: ProtectedRoutesConfig = {
 
 // The look of the whole site: classic | editorial | swiss | aurora | terminal
 // Each one sets colors, fonts, background and home page layout (see aesthetics.ts).
-const aesthetic: AestheticName = "editorial";
+const aesthetic: AestheticName = "classic";
 
 // Fine-tune the aesthetic: anything set here wins over its choices.
 const styleOverrides: Partial<StyleConfig> = {
